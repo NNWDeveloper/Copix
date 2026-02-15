@@ -1,0 +1,12 @@
+COPIX Clipboard Manager FREEWARE LICENSE
+Copyright (C) 2026 Matěj Truxa – NNW Developer
+
+This software is provided "as-is", without any express or implied warranty. The author will not be liable for any damages arising from its use.
+
+You are granted a free license to use this software for personal or commercial purposes, subject to the following restrictions:
+
+1. You may not modify, reverse engineer, decompile, or disassemble the software.
+
+2. You may not redistribute the software as part of another product or project.
+
+3. The software remains the property of the author, and this notice must not be removed or altered.
